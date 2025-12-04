@@ -1,0 +1,83 @@
+{
+  "personalInfo": {
+    "name": "李月恩",
+    "title": "大学老师",
+    "email": "386093354@qq.com",
+    "phone": "+86 138-0000-0000",
+    "address": "中国",
+    "avatar": "",
+    "bio": "热爱编程，专注于全栈开发，拥有丰富的项目经验。擅长前端和后端技术，致力于创造优秀的用户体验。"
+  },
+  "education": [
+    {
+      "id": "edu1",
+      "school": "XX大学",
+      "degree": "本科",
+      "major": "计算机科学与技术",
+      "startDate": "2018-09",
+      "endDate": "2022-06",
+      "description": "主修课程：数据结构、算法、数据库系统、软件工程等"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp1",
+      "company": "XX科技有限公司",
+      "position": "全栈开发工程师",
+      "startDate": "2022-07",
+      "endDate": "至今",
+      "description": "负责公司核心产品的开发和维护",
+      "achievements": [
+        "开发了多个Web应用，提升了用户体验",
+        "优化了系统性能，响应时间减少30%",
+        "带领团队完成了多个重要项目"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill1",
+      "name": "JavaScript",
+      "level": 5,
+      "category": "编程语言"
+    },
+    {
+      "id": "skill2",
+      "name": "TypeScript",
+      "level": 4,
+      "category": "编程语言"
+    },
+    {
+      "id": "skill3",
+      "name": "React",
+      "level": 5,
+      "category": "前端框架"
+    },
+    {
+      "id": "skill4",
+      "name": "Next.js",
+      "level": 4,
+      "category": "前端框架"
+    },
+    {
+      "id": "skill5",
+      "name": "Node.js",
+      "level": 4,
+      "category": "后端技术"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj1",
+      "name": "个人博客系统",
+      "description": "基于Next.js开发的个人博客系统，支持Markdown编辑和文章管理",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "link": "https://example.com",
+      "github": "https://github.com/example"
+    }
+  ]
+}
